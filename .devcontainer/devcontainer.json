@@ -1,0 +1,16 @@
+{
+  "name": "py311-latest-torch-transformers",
+
+  "build": {
+    "dockerfile": "Dockerfile"
+    // Apple Silicon 如需 arm64，可加:
+    // "platform": "linux/arm64"
+  },
+
+  "workspaceFolder": "/workspaces/${containerWorkspaceFolderBasename}",
+
+  "extensions": [
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ]
+}
